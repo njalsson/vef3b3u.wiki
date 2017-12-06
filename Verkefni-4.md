@@ -1,0 +1,1 @@
+Sama og Sjalfsalinn nema ad i stadin fyrir ad gefa gos, gefur hann hros!
